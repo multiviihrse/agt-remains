@@ -45,11 +45,11 @@
       const approved=await response.json();
       if(!Array.isArray(approved))throw Error('Resposta inválida');
       const fragment=document.createDocumentFragment();
-      approved.forEach(p=>fragment.append(cardFor(p)));const demoResponse=await fetch('https://tfzjpuqjvfpqqdpgpknb.supabase.co/rest/v1/agt_demo_characters?select=*&order=id.asc',{headers:{apikey:key},cache:'no-store'});if(demoResponse.ok){const demos=await demoResponse.json();if(Array.isArray(demos))demos.forEach(p=>fragment.append(cardFor({...p,_demo:true})));}
+      approved.forEach(p=>fragment.append(cardFor(p)));
       grid.replaceChildren(fragment);
       loaded=true;
       if(!grid.children.length)grid.textContent='Nenhum personagem aprovado até o momento.';
-    }catch(error){console.error('Fichário: não foi possível carregar personagens aprovados',error);}
+    }catch(error){console.error('Fichário: não foi possível carregar personagens aprovados',error);if(!loaded)grid.textContent='Não foi possível carregar os personagens. Atualize a página para tentar novamente.';}
     finally{loading=null;}})();
     return loading;
   }
