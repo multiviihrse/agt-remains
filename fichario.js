@@ -3,7 +3,37 @@
 (() => {
   const grid = document.querySelector('#fichario .file-grid');
   if (!grid) return;
-  // As colunas são gerenciadas pelo CSS, sem medições contínuas em JavaScript.
+  // Reorganiza somente quando a largura ou a altura real de uma ficha muda.
+  let frame=0;
+  const observed=new Set();
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(layout);};
+  const observer=new ResizeObserver(schedule);
+  observer.observe(grid);
+  function layout(){
+    frame=0;
+    const cards=[...grid.querySelectorAll(':scope > .file-card')];
+    for(const card of observed)if(!cards.includes(card)){observer.unobserve(card);observed.delete(card);}
+    for(const card of cards)if(!observed.has(card)){observed.add(card);observer.observe(card);}
+    const width=grid.clientWidth;
+    if(!width)return;
+    if(!cards.length){grid.classList.remove('file-masonry-live');grid.style.removeProperty('--masonry-height');return;}
+    const gap=10, count=Math.max(1,Math.floor((width+gap)/(480+gap)));
+    const cardWidth=(width-gap*(count-1))/count;
+    grid.classList.add('file-masonry-live');
+    grid.style.setProperty('--masonry-width',cardWidth+'px');
+    const heights=Array(count).fill(0);
+    for(const card of cards){
+      const col=heights.indexOf(Math.min(...heights));
+      card.style.setProperty('--masonry-x',col*(cardWidth+gap)+'px');
+      card.style.setProperty('--masonry-y',heights[col]+'px');
+      heights[col]+=card.offsetHeight+gap;
+    }
+    grid.style.setProperty('--masonry-height',Math.max(0,...heights)-gap+'px');
+  }
+  new MutationObserver(schedule).observe(grid,{childList:true});
+  grid.addEventListener('toggle',schedule,true);
+  window.addEventListener('hashchange',schedule);
+  schedule();
   let loaded=false;
   let loading=null;
   const endpoint='https://tfzjpuqjvfpqqdpgpknb.supabase.co/rest/v1/agt_public_fichario?select=*&order=reviewed_at.desc';
