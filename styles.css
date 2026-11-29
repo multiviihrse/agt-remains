@@ -2158,3 +2158,7 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 /* Sistema e Combate: largura integral dentro do padding da página. */
 :is(#sistema,#combate) .article-card.system-content{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box;grid-template-columns:minmax(0,1fr)!important;align-self:stretch}
 :is(#sistema,#combate) .system-viewport{width:100%!important;min-width:0!important;max-width:100%!important}
+
+/* Fichário: grade responsiva pela largura útil, preenchida da esquerda para a direita. */
+#fichario .file-grid,#fichario .file-grid.file-masonry{display:grid!important;columns:auto!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr))!important;gap:10px!important;width:100%!important;max-width:100%!important;align-items:start!important;align-content:start!important}
+#fichario .file-grid>.file-card,#fichario .file-grid.file-masonry>.file-card{display:block!important;min-width:0!important;width:100%!important;margin:0!important;align-self:start!important}
