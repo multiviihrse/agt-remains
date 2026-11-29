@@ -2162,3 +2162,7 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 /* Fichário: grade responsiva pela largura útil, preenchida da esquerda para a direita. */
 #fichario .file-grid,#fichario .file-grid.file-masonry{display:grid!important;columns:auto!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr))!important;gap:10px!important;width:100%!important;max-width:100%!important;align-items:start!important;align-content:start!important}
 #fichario .file-grid>.file-card,#fichario .file-grid.file-masonry>.file-card{display:block!important;min-width:0!important;width:100%!important;margin:0!important;align-self:start!important}
+
+/* Masonry responsivo: posicionamento pela coluna mais curta, sem linhas fixas. */
+#fichario .file-grid.file-masonry-live{display:block!important;position:relative!important;columns:auto!important;height:var(--masonry-height,auto)!important}
+#fichario .file-grid.file-masonry-live>.file-card{position:absolute!important;top:0!important;left:0!important;width:var(--masonry-width,100%)!important;transform:translate(var(--masonry-x,0px),var(--masonry-y,0px))!important;margin:0!important}
