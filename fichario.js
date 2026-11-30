@@ -17,7 +17,7 @@
     const width=grid.clientWidth;
     if(!width)return;
     if(!cards.length){grid.classList.remove('file-masonry-live');grid.style.removeProperty('--masonry-height');return;}
-    const gap=10, count=Math.max(1,Math.floor((width+gap)/(480+gap)));
+    const gap=10, count=Math.max(1,Math.floor((width+gap)/(320+gap)));
     const cardWidth=(width-gap*(count-1))/count;
     grid.classList.add('file-masonry-live');
     grid.style.setProperty('--masonry-width',cardWidth+'px');
