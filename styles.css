@@ -2171,3 +2171,27 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 #fichario .file-grid{container-type:inline-size}
 #fichario .file-grid>.file-card{box-sizing:border-box!important;max-width:100%!important;overflow-wrap:anywhere}
 @container (max-width:970px){#fichario .file-grid>.file-card{padding:32px 16px!important}#fichario .file-identity{grid-template-columns:35% minmax(0,1fr)!important;gap:8px!important}#fichario .file-identity>.file-info{left:0!important}#fichario .file-identity .file-portrait-frame{left:0!important;top:0!important;margin-bottom:0!important}}
+
+/* Fichário: reserva uniforme para a biografia de até 300 caracteres.
+   Altura em linhas, ajustada à largura efetiva de cada cartão. */
+#fichario .file-grid>.file-card{container-type:inline-size}
+#fichario .file-info .file-bio{
+  box-sizing:border-box;
+  flex:none;
+  height:10lh;
+  min-height:10lh;
+  max-height:10lh;
+  overflow-y:auto;
+  overflow-wrap:anywhere;
+  scrollbar-width:none;
+}
+#fichario .file-info .file-bio::-webkit-scrollbar{display:none}
+@container (min-width:420px){
+  #fichario .file-info .file-bio{height:8lh;min-height:8lh;max-height:8lh}
+}
+@container (max-width:340px){
+  #fichario .file-info .file-bio{height:13lh;min-height:13lh;max-height:13lh}
+}
+@container (max-width:250px){
+  #fichario .file-info .file-bio{height:17lh;min-height:17lh;max-height:17lh}
+}
