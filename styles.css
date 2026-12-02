@@ -2199,6 +2199,6 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
   #fichario .file-identity>.file-info{width:calc(65% - 8px)}
 }
 
-/* Kings: nomes dos personagens nos cartões do fichário. */
+/* Norican: nomes dos personagens nos cartões do fichário. */
 #fichario .file-info > .file-character-name,
-#fichario .file-info > .file-character-name > .file-character-link{font-family:'Kings',cursive!important;font-weight:400!important}
+#fichario .file-info > .file-character-name > .file-character-link{font-family:'Norican',cursive!important;font-weight:400!important}
