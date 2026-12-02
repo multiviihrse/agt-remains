@@ -2201,4 +2201,5 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 
 /* Norican: nomes dos personagens nos cartões do fichário. */
 #fichario .file-info > .file-character-name,
-#fichario .file-info > .file-character-name > .file-character-link{font-family:'Norican',cursive!important;font-weight:400!important}
+#fichario .file-info > .file-character-name > .file-character-link{font-family:'Norican',cursive!important;font-weight:400!important;font-size:30px!important}
+#fichario .file-info > .file-character-name{height:36px!important;min-height:36px!important;max-height:36px!important;flex:0 0 36px!important;line-height:36px!important}
