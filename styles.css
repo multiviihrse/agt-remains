@@ -2224,3 +2224,6 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 .sidebar .sidebar-logo-frame{width:161px!important;max-width:161px!important;height:72px!important}
 .sidebar .sidebar-logo-image{max-height:72px!important}
 .sidebar nav{padding-top:30px!important}
+
+/* Oculta os botões de busca e visitantes na página inicial, preservando o menu mobile. */
+.app:has(#inicio.active) .topbar .top-actions{display:none!important}
