@@ -2214,3 +2214,7 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 #personagem .cas-form input:not([type="hidden"]),#personagem .cas-form textarea,#personagem .cas-form select,#personagem .cas-form .cas-fields label,#personagem .cas-form .cas-powers label,#personagem .cas-form .cas-hint,#personagem .cas-form .cas-power p{font-family:var(--font-texto)!important;font-size:12px!important}
 #ambientacao .dossier-body p{font-family:var(--font-texto)!important;font-size:12px!important}
 #ficha .ficha-power-title,#ficha .ficha-relation strong{font-size:14px!important}
+
+/* Menu lateral: apenas os rótulos, sem ícones de navegação. */
+.sidebar .nav-link > .nav-rune{display:none!important}
+.sidebar .nav-link{gap:0!important}
