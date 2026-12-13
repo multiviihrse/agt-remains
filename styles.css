@@ -254,7 +254,7 @@ body:has(.page.active:not(#inicio)) .app::before{opacity:.8!important}
 /* AGT: hierarquia de fontes e centralização do banner — 18/11/2026.
    Google Fonts: referências web às famílias enviadas pelo autor.
    Nenhum arquivo de fonte é distribuído dentro deste pacote. */
-:root{--font-titulos:'IM Fell Double Pica',Georgia,serif;--font-titulos-sc:'IM Fell Double Pica SC',Georgia,serif;--font-subtitulos:'Bitter',Georgia,serif;--font-texto:'Special Gothic',Arial,sans-serif;}
+:root{--font-titulos:'IM Fell Double Pica',Georgia,serif;--font-titulos-sc:'IM Fell Double Pica SC',Georgia,serif;--font-subtitulos:'Bitter',Georgia,serif;--font-texto:Verdana,Arial,sans-serif;}
 body,button,input,select,textarea{font-family:var(--font-texto)!important;}
 /* Títulos principais, caixas de navegação e capítulos. */
 .hero-copy h1,.feature strong,.story-panel h2,.section-head h2,
@@ -1483,8 +1483,8 @@ body:has(.page.active:not(#inicio)) .app::before {
 #ficha .ficha-main>.ficha-panel .ficha-stat-track{max-width:none}
 
 /* Criação de personagem: corpo do formulário em 13px; títulos mantêm hierarquia própria. */
-#personagem .cas-form{font-size:13px!important}
-#personagem .cas-form input:not([type="hidden"]),#personagem .cas-form textarea,#personagem .cas-form select,#personagem .cas-form .cas-fields label,#personagem .cas-form .cas-powers label,#personagem .cas-form .cas-hint,#personagem .cas-form .cas-power p{font-size:13px!important}
+#personagem .cas-form{font-size:12px}
+#personagem .cas-form input:not([type="hidden"]),#personagem .cas-form textarea,#personagem .cas-form select,#personagem .cas-form .cas-fields label,#personagem .cas-form .cas-powers label,#personagem .cas-form .cas-hint,#personagem .cas-form .cas-power p{font-size:12px}
 
 /* AGT TYPOGRAPHY SYSTEM — fonte única de referência para todas as páginas.
    Alterar os tokens abaixo atualiza os níveis tipográficos do site inteiro. */
@@ -1495,7 +1495,7 @@ body:has(.page.active:not(#inicio)) .app::before {
  --text-h2:22px;
  --text-h3:16px;
  --text-h4:14px;
- --text-body:14px;
+ --text-body:12px;
  --text-secondary:12px;
  --text-caption:10px;
  --font-size-body:var(--text-body);
@@ -2209,3 +2209,8 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 
 /* Centraliza horizontalmente o conjunto ícone + texto de cada item. */
 .sidebar .nav-link{justify-content:center!important;text-align:center}
+
+/* Texto comum: Verdana 12px; preserva títulos, navegação, tags e destaques. */
+#personagem .cas-form input:not([type="hidden"]),#personagem .cas-form textarea,#personagem .cas-form select,#personagem .cas-form .cas-fields label,#personagem .cas-form .cas-powers label,#personagem .cas-form .cas-hint,#personagem .cas-form .cas-power p{font-family:var(--font-texto)!important;font-size:12px!important}
+#ambientacao .dossier-body p{font-family:var(--font-texto)!important;font-size:12px!important}
+#ficha .ficha-power-title,#ficha .ficha-relation strong{font-size:14px!important}
