@@ -2206,3 +2206,6 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 
 /* Deslocamento visual apenas do nome, sem mover os demais elementos. */
 #fichario .file-info > .file-character-name{transform:translateY(15px)}
+
+/* Centraliza horizontalmente o conjunto ícone + texto de cada item. */
+.sidebar .nav-link{justify-content:center!important;text-align:center}
