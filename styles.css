@@ -2218,3 +2218,9 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 /* Menu lateral: apenas os rótulos, sem ícones de navegação. */
 .sidebar .nav-link > .nav-rune{display:none!important}
 .sidebar .nav-link{gap:0!important}
+
+/* Logo lateral: aumento discreto e maior respiro acima e abaixo da divisória. */
+.sidebar .brand{height:122px!important;min-height:122px!important;flex:0 0 122px!important;padding-top:25px!important}
+.sidebar .sidebar-logo-frame{width:161px!important;max-width:161px!important;height:72px!important}
+.sidebar .sidebar-logo-image{max-height:72px!important}
+.sidebar nav{padding-top:30px!important}
