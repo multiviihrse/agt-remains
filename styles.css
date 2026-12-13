@@ -1573,7 +1573,7 @@ body{font-family:var(--font-texto)!important;font-size:var(--text-body)!importan
 /* Menu lateral: tipografia oficial da navegação. */
 .sidebar .nav-link{
  font-family:var(--font-subtitulos)!important;
- font-size:var(--text-navigation)!important;
+ font-size:14px!important;
  text-transform:uppercase!important;
  letter-spacing:1px!important;
 }
